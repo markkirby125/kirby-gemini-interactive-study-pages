@@ -10,11 +10,11 @@ Source: Owner's Nov 2026 YouTube dossier (*Educraft — "Gemini Notebook Can Now
 
 ## 🪄 The Magic Prompt
 
-Copy and paste this directly to your AI (Cursor, Windsurf, Claude Code, Antigravity) to install from the monorepo *(standalone repo URL `https://github.com/markkirby125/kirby-gemini-interactive-study-pages` will be activated once published)*:
+Copy and paste this directly to your AI (Cursor, Windsurf, Claude Code, Antigravity) to install from the standalone repo `https://github.com/markkirby125/kirby-gemini-interactive-study-pages`:
 
 ```markdown
-@agent Install the kirby-gemini-interactive-study-pages skill from: https://github.com/markkirby125/kirby-skills (subdirectory `kirby-gemini-interactive-study-pages/`)
-1. Read `kirby-gemini-interactive-study-pages/SKILL.md` and `kirby-gemini-interactive-study-pages/references/` from the repository.
+@agent Install the kirby-gemini-interactive-study-pages skill from: https://github.com/markkirby125/kirby-gemini-interactive-study-pages
+1. Read `SKILL.md` and `references/` from the repository root.
 2. Place into your environment's skills/rules directory preserving the dispatcher structure.
 3. Confirm when installation is complete.
 ```
