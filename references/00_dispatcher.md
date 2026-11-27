@@ -1,6 +1,6 @@
 # Gemini Interactive Study Pages — Dispatcher
 
-This skill guides users and agents through preparing prompts and verifying exports for **standalone interactive HTML study pages** inside **Google Gemini Notebook / NotebookLM** (reported in the owner's Nov 2026 dossier `Hgvmh9i3d50` as available on both free and paid plans — `risk: unverified`, single-source; confirm availability in your account), as an alternative to static study guides, flashcards, and infographics.
+This skill guides users and agents through preparing prompts and verifying exports for **standalone interactive HTML study pages** inside **Google Gemini Notebook / NotebookLM** (reported in the owner's Nov 2026 dossier `Hgvmh9i3dS0` as available on both free and paid plans — `risk: unverified`, single-source; confirm availability in your account), as an alternative to static study guides, flashcards, and infographics.
 
 ## 📚 Module Index
 - **Module 1: Hidden Study Page Generator Workflow** -> Read `./module_1_hidden_study_page_generator_workflow.md`

@@ -1,6 +1,6 @@
 # Module 1: Hidden Study Page Generator Workflow
 
-*Source: Owner's Nov 2026 YouTube dossier (Educraft — "Gemini Notebook Can Now Build Interactive Study Pages (New Feature)", logged as `Hgvmh9i3d50`, Nov 18, 2026; single-source, unverified, not live-retrieved).*
+*Source: Owner's Nov 2026 YouTube dossier (Educraft — "Gemini Notebook Can Now Build Interactive Study Pages (New Feature)", `Hgvmh9i3dS0`, Nov 18, 2026; single-source, unverified, UI not live-retrieved).*
 
 ---
 

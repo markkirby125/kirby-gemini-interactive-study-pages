@@ -6,7 +6,7 @@ Google Gemini Notebook / NotebookLM is reported in a single-source walkthrough t
 
 **The solution:** `kirby-gemini-interactive-study-pages` documents the reported unlock workflow, the 6-parameter prompt schema, and the standalone `.html` download/deployment pipeline for classrooms, client onboarding portals, and interactive SEO/PR lead-magnet microsites.
 
-Source: Owner's Nov 2026 YouTube dossier (*Educraft — "Gemini Notebook Can Now Build Interactive Study Pages (New Feature)"*, logged as `Hgvmh9i3d50`, Nov 18, 2026; single-source, not live-retrieved — confirm UI availability in your own account).
+Source: Owner's Nov 2026 YouTube dossier (*Educraft — "Gemini Notebook Can Now Build Interactive Study Pages (New Feature)"*, `Hgvmh9i3dS0`, Nov 18, 2026; single-source, unverified, UI not live-retrieved — confirm UI availability in your own account).
 
 ## 🪄 The Magic Prompt
 

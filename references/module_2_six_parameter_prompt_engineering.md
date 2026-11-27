@@ -1,20 +1,20 @@
 # Module 2: 6-Parameter Customization Prompt Engineering
 
-*Source: Owner's Nov 2026 YouTube dossier (Educraft, logged as `Hgvmh9i3d50`, Nov 18, 2026; single-source, unverified, not live-retrieved).*
+*Source: Owner's Nov 2026 YouTube dossier (Educraft, `Hgvmh9i3dS0`, Nov 18, 2026; single-source, unverified, UI not live-retrieved).*
 
 ---
 
 ## 2.1 The 6-Parameter Customization Schema
-Before pasting into Gemini Notebook, fill in required Parameters 1, 2, and 6, and configure or intentionally leave Parameters 3–5 blank where notebook autonomy is desired:
+Before pasting into Gemini Notebook, fill in Parameters 1, 2, and 6, and configure or omit Parameters 3–5 (and the optional 5-question assessment quiz inside Parameter 6) as needed:
 
 | # | Parameter | Purpose & Valid Inputs | Reported Default / Omit Behavior (confirm in-account) |
 |---|---|---|---|
 | 1 | **Thematic Area / Main Topic** | Exact domain or subject focus (e.g., *Alexander the Great*, *Quantum Physics*, *Photosynthesis*, *Commercial HVAC Troubleshooting*) | Required — defines page scope from notebook sources |
 | 2 | **Target Student Age / Grade Level** | Reading comprehension & complexity target (e.g., *10th graders*, *undergraduate engineers*, *commercial facilities managers*) | Required — adapts vocabulary, depth, and quiz difficulty |
-| 3 | **Required Subtopics** | Explicit list of sub-sections to cover on the page | Optional (reported) — omit / leave blank to let Gemini Notebook derive sections from sources |
-| 4 | **Main Colors / Visual Styling** | Palette hex codes or visual theme instructions | Optional (reported) — leave blank to apply Gemini Notebook's default style (confirm in-account) |
-| 5 | **Output Language** | Any target language (name the target language explicitly in the prompt; use any UI language selector manually if presented) | Optional (reported) — reported default is English if omitted (confirm in-account) |
-| 6 | **Interactive UI Components & Assessment** | Explicit list of interactive modules to generate | Required — request only the components your sources support |
+| 3 | **Required Subtopics** | Explicit list of sub-sections to cover on the page | Optional (reported) — remove this block completely to let Gemini Notebook derive sections from sources |
+| 4 | **Main Colors / Visual Styling** | Palette hex codes or visual theme instructions | Optional (reported) — **creator recommends leaving as-is for default styling** (confirm in-account) |
+| 5 | **Output Language** | Any target language (name the target language explicitly in the prompt **and scroll down to select the output language in the Notebook UI**) | Optional (reported) — reported default is English if omitted (confirm in-account) |
+| 6 | **Interactive UI Components & Assessment** | Explicit list of interactive modules to generate | Required — request supported components; the 5-question assessment quiz sub-block is optional and can be omitted if no quiz is wanted |
 
 ## 2.2 Recommended Interactive Component Checklist
 Include these component directives in Parameter 6 to maximize visual utility and engagement:

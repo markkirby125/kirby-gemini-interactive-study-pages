@@ -1,6 +1,6 @@
 # Module 3: Standalone `.html` Export & Deployment
 
-*Source: Owner's Nov 2026 YouTube dossier (Educraft, logged as `Hgvmh9i3d50`, Nov 18, 2026; single-source, unverified, not live-retrieved) & cross-skill deployment standards.*
+*Source: Owner's Nov 2026 YouTube dossier (Educraft, `Hgvmh9i3dS0`, Nov 18, 2026; single-source, unverified, UI not live-retrieved) & cross-skill deployment standards.*
 
 ---
 
